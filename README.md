@@ -15,6 +15,14 @@
 
 <br>
 
+### the tools i use
+
+<p align="left">
+  <img src="assets/stack.svg" alt="Claude, Codex, Figma, Krita, HTML, CSS, React, Vercel, Supabase">
+</p>
+
+<br>
+
 ## things i've made
 
 <a href="https://github.com/nokzon/touchbar-claude"><img align="left" src="https://github.com/user-attachments/assets/f6561446-86c8-4908-834e-499452944474" alt="touchbar-claude: a tiny pixel Claude on the MacBook Touch Bar" width="44%"></a>
@@ -31,13 +39,6 @@ a tiny pixel claude that lives on your macbook touch bar and shows what claude c
 
 <br>
 
-## 🧰 stuff i use
-
-<p align="center">
-  <img src="assets/stack.svg" alt="Claude, Codex, Figma, Krita, HTML, CSS, React, Vercel, Supabase">
-</p>
-
-<br>
 
 <p align="center">
   <img src="assets/footer.svg" alt="thanks for stopping by! made with one too many shots of coffee" width="100%">
