@@ -9,27 +9,21 @@
 
 <br>
 
-## ☕ a bit about me
+## a little bit about me! 
 
-<img align="right" src="assets/star.png" width="56" alt="">
-
-- 🎨 &nbsp;i'm a **freelance design engineer**: i design the thing, then i build the thing
-- 🛵 &nbsp;was a product design intern at **grab**, making llm features feel usable
-- 🏫 &nbsp;cs @ mmu cyberjaya · co-president of **hackerspace mmu**
-- 🏆 &nbsp;1st runner up @ **umhackathon 2026** (top 2 of 136 teams)
-- 📓 &nbsp;off the clock: journalling with ripped-up receipts, bouldering, crochet
-- ⚡ &nbsp;fun fact: i financially support coffee shops
+<picture><img src="assets/about.svg" alt="i'm a design engineer who cares about the little details that make products feel good to use! i've worked across corporate and startup environments, and love building cute little side projects in my free time. outside of nitpicking my own designs, i play the drums and go bouldering. i also enjoy going on walks with music BLASTING in my ears! my fuel of choice? an iced latte with a side of fries at a cozy cafe" width="100%"></picture>
 
 <br>
 
 ## things i've made
 
-<a href="https://github.com/nokzon/touchbar-claude"><img src="https://github.com/user-attachments/assets/f6561446-86c8-4908-834e-499452944474" alt="touchbar-claude: a tiny pixel Claude on the MacBook Touch Bar" width="100%"></a>
+<a href="https://github.com/nokzon/touchbar-claude"><img align="left" src="https://github.com/user-attachments/assets/f6561446-86c8-4908-834e-499452944474" alt="touchbar-claude: a tiny pixel Claude on the MacBook Touch Bar" width="44%"></a>
 
-**[touchbar-claude](https://github.com/nokzon/touchbar-claude)**<br>
+**[touchbar-claude](https://github.com/nokzon/touchbar-claude)**<br>**1M+ views on 𝕏 &nbsp;·&nbsp; 160+ stars on github**
+
 a tiny pixel claude that lives on your macbook touch bar and shows what claude code is up to: **ready**, **building**, **needs you** or **done**. running a bunch of sessions? each one gets its own button, sorted by who needs you most, so you can stop tab-hopping (╭ರ_•́)
 
-<br>
+<br clear="left">
 
 ### other things i've made
 
