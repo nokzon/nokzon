@@ -9,27 +9,6 @@
 
 <br>
 
-## ✨ things i've made
-
-<a href="https://github.com/nokzon/touchbar-claude"><img src="https://github.com/user-attachments/assets/f6561446-86c8-4908-834e-499452944474" alt="touchbar-claude: a tiny pixel Claude on the MacBook Touch Bar" width="100%"></a>
-
-**[touchbar-claude](https://github.com/nokzon/touchbar-claude)** · a tiny pixel claude that lives on your macbook touch bar and shows what claude code is up to: ready, building, needs you or done (╭ರ_•́)
-
-<br>
-
-### other things i've made
-
-<p align="center">
-  <picture><img src="assets/gallery/tile-pomato.png" alt="Pomato, a pomodoro timer design" width="49%"></picture>
-  <picture><img src="assets/gallery/tile-fci-forums.png" alt="Unofficial FCI Forums design" width="49%"></picture>
-</p>
-<p align="center">
-  <picture><img src="assets/gallery/tile-bookit.png" alt="Bookit, a book scanning app" width="49%"></picture>
-  <picture><img src="assets/gallery/tile-cleves-moods.png" alt="Cleve's Moods, a board of Cleve animations" width="49%"></picture>
-</p>
-
-<br>
-
 ## ☕ a bit about me
 
 <img align="right" src="assets/star.png" width="56" alt="">
@@ -40,6 +19,21 @@
 - 🏆 &nbsp;1st runner up @ **umhackathon 2026** (top 2 of 136 teams)
 - 📓 &nbsp;off the clock: journalling with ripped-up receipts, bouldering, crochet
 - ⚡ &nbsp;fun fact: i financially support coffee shops
+
+<br>
+
+## things i've made
+
+<a href="https://github.com/nokzon/touchbar-claude"><img src="https://github.com/user-attachments/assets/f6561446-86c8-4908-834e-499452944474" alt="touchbar-claude: a tiny pixel Claude on the MacBook Touch Bar" width="100%"></a>
+
+**[touchbar-claude](https://github.com/nokzon/touchbar-claude)**<br>
+a tiny pixel claude that lives on your macbook touch bar and shows what claude code is up to: **ready**, **building**, **needs you** or **done**. running a bunch of sessions? each one gets its own button, sorted by who needs you most, so you can stop tab-hopping (╭ರ_•́)
+
+<br>
+
+### other things i've made
+
+<picture><img src="assets/gallery/carousel.svg" alt="other things i've made: Pomato, Unofficial FCI Forums, Bookit, Cleve's Moods, a cooking rhythm game, a pixel farming game, Cat Calculator, a ghost flying game" width="100%"></picture>
 
 <br>
 
